@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+# React Real-Time Weather Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive and minimal weather dashboard built with **React** that fetches and displays **real-time weather data** from the **OpenWeatherMap API**.  
+Users can search for cities, view current temperature and weather icons — all rendered dynamically with smooth loading states.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Features
+- **Search Cities** – Fetch and display weather data for any city worldwide.  
+- **Real-Time Data** – Uses the OpenWeatherMap API for up-to-date weather conditions.  
+- **3-Day Forecast** – Displays upcoming temperature trends and conditions.  
+- **Weather Icons** – Visual representation of current conditions.  
+- **Loading States** – Smooth feedback while fetching data.  
+- **Clean & Minimal UI** – Focused on readability and usability.  
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠 Tech Stack
+- **React** – UI development  
+- **OpenWeatherMap API** – Weather data source  
+- **Axios** – API requests  
+- **CSS** – Custom styling for a minimal and responsive design
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🚀 Getting Started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/kirolos-136/Weather_Dashboard.git
+cd my-app
+```
 
-### `npm run build`
+### 2️⃣ Install Dependencies
+```bash
+npm install
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 3️⃣ Add API Key
+Sign up at [OpenWeatherMap](https://openweathermap.org/api) to get your free API key.  
+Create a `.env` file in the root directory and add:
+```
+REACT_APP_WEATHER_API_KEY=your_api_key_here
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 4️⃣ Run the Application
+```bash
+npm start
+```
+Open **[http://localhost:3000](http://localhost:3000)** in your browser.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 📂 Project Structure
+```
+src/
+ ├── components/      # Reusable UI components
+ ├── pages/           # Main dashboard page
+ ├── App.js           # App logic & routing
+ ├── index.js         # Entry point
+ └── styles/          # CSS styles
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📄 License
+This project is licensed under the **MIT License** — you’re free to use and modify it.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🔗 Live Demo
+👉 [Click here to open the app](https://kirolos136.github.io/Weather_Dashboard)  
